@@ -1,3 +1,9 @@
-# Cuestiones a resolver en la 1ª reunión con Scalian (27/02/2026)
+## Cuestiones a resolver en la 1ª reunión con Scalian (27/02/2026)
+
 1. El cuestionario que puebla el .csv ¿está hecho o lo hacemos? Si lo hacemos ¿google forms, plataforma en Scalian,....?
 2. Explicación campos cuestionario (índices numéricos,...)
+
+3. ¿Utilizamos directamente este DATASET? ¿Falta por completar o llegarán datos nuevos por parte del TFG?
+4. Metricas de Exito: Definir cuando este proyecto está realizado, qué se considera exito en este 
+5. Tech: Confirmar frontend React / Stack de tecnologías a utilizar.
+6. Scope: Definir MVP y expectativas de funcionalidades a tener en cuenta (power BI?)
