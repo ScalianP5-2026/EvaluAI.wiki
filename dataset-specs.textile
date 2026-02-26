@@ -1,28 +1,29 @@
-empleado_id                           EMP_0012 (¿auto inc.? ¿hay id empleado en scalian? ¿cómo se inicia sesión para rellenar cuestionario?)
-fecha_respuesta                       timestamp
-edad                                  int
-genero                                sing. choice
-departamento                          sing. choice
-antiguedad_empresa                    sing. choice
-nivel_estudios                        sing. choice
-frecuencia_uso_ia                     int 1-5
-herramientas_ia_utilizadas            mult. choice
-nivel_integracion_ia                  int 1-5
-tipo_formacion_recibida               mult. choice
-indice_motivacion                     float 1.0 - 7.0
-indice_desarrollo_talento             float 1.0 - 7.0
-indice_autoeficacia                   float 1.0 - 7.0
-indice_experiencia_aprendizaje        float 1.0 - 7.0
-indice_aceptacion_ia                  float 1.0 - 7.0
-p1_utilizo_ia_para_aprendizaje        int 1-7
-p2_ia_facilita_mi_aprendizaje         int 1-7
-p3_motivado_participar_formacion      int 1-7
-p4_interes_desarrollar_competencias   int 1-7
-p5_formacion_contribuye_crecimiento   int 1-7
-p6_mejoro_habilidades_laborales       int 1-7
-p7_confianza_afrontar_retos           int 1-7
-p8_preparado_aplicar_conocimientos    int 1-7
-p9_confio_uso_ia_aprendizaje          int 1-7
-p10_ia_util_desarrollo_profesional    int 1-7
-comentarios_experiencia_ia            string
-sugerencias_mejor                     string
+|_. Campo                               |_. Tipo |
+| empleado_id                           | EMP_0012 (¿auto inc.? ¿hay id empleado en scalian? ¿cómo se inicia sesión para rellenar cuestionario?) |
+| fecha_respuesta                       | timestamp |
+| edad                                  | int |
+| genero                                | sing. choice |
+| departamento                          | sing. choice |
+| antiguedad_empresa                    | sing. choice |
+| nivel_estudios                        | sing. choice |
+| frecuencia_uso_ia                     | int 1-5 |
+| herramientas_ia_utilizadas            | mult. choice |
+| nivel_integracion_ia                  | int 1-5 |
+| tipo_formacion_recibida               | mult. choice |
+| indice_motivacion                     | float 1.0 - 7.0 |
+| indice_desarrollo_talento             | float 1.0 - 7.0 |
+| indice_autoeficacia                   | float 1.0 - 7.0 |
+| indice_experiencia_aprendizaje        | float 1.0 - 7.0 |
+| indice_aceptacion_ia                  | float 1.0 - 7.0 |
+| p1_utilizo_ia_para_aprendizaje        | int 1-7 |
+| p2_ia_facilita_mi_aprendizaje         | int 1-7 |
+| p3_motivado_participar_formacion      | int 1-7 |
+| p4_interes_desarrollar_competencias   | int 1-7 |
+| p5_formacion_contribuye_crecimiento   | int 1-7 |
+| p6_mejoro_habilidades_laborales       | int 1-7 |
+| p7_confianza_afrontar_retos           | int 1-7 |
+| p8_preparado_aplicar_conocimientos    | int 1-7 |
+| p9_confio_uso_ia_aprendizaje          | int 1-7 |
+| p10_ia_util_desarrollo_profesional    | int 1-7 |
+| comentarios_experiencia_ia            | string |
+| sugerencias_mejor                     | string |
