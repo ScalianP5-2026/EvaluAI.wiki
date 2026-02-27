@@ -32,7 +32,13 @@
 
 6. ¿Qué criterios definirán que el proyecto se considera finalizado con éxito?
  
-    ¿Que metricas? Tecnicas, Funciones, academicas 
+    ¿Que metricas? 
+
+    Tecnicas,
+
+    Funciones,
+
+    Academicas 
 
 7. Scope: 
 
