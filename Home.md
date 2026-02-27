@@ -26,6 +26,8 @@
 
     -Power BI? 
 
+    -Despliegue (nube / maquina del equipo)
+
     -Otras Restricciones?
 
 6. ¿Qué criterios definirán que el proyecto se considera finalizado con éxito?
