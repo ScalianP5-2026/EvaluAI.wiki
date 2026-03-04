@@ -1,3 +1,4 @@
+## Miércoles 26 de febrero de 2026 - Home
 ## Cuestiones a resolver en la 1ª reunión con Scalian (27/02/2026)
 
 1. El cuestionario que alimenta el .csv ¿está definido o es necesario que lo diseñemos desde cero? 
