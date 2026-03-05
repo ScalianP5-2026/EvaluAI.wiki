@@ -10,12 +10,11 @@ Ajustar backlog
 Asignar tareas fin de semana / lunes
 
 ## Planificación de Sprints
-├── Sprints
-│     ├── Sprint 0 (27 feb – 2 mar)
-│     ├── Sprint 1 (2 mar – 6 mar)
-│     ├── Sprint 2 (6 mar – 13 mar)
-│     ├── Sprint 3 (13 mar – 20 mar)
-│     └── Sprint 4 (20 mar – 23 mar)
+* Sprint 0 (27 feb – 2 mar)
+* Sprint 1 (2 mar – 6 mar)
+* Sprint 2 (6 mar – 13 mar)
+* Sprint 3 (13 mar – 20 mar)
+* Sprint 4 (20 mar – 23 mar)
 
 
 ### 🟦 Sprint 0 - 27 feb – 2 mar (4 días)
