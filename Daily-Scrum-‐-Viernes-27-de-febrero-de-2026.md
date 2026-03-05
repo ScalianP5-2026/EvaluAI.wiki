@@ -1,4 +1,4 @@
-# Daily Scrum – Viernes 27 de febrero de 2026
+# Daily Scrum
 
 **Fecha:** 27/02/2026  
 **Tipo:** 1ª sesión – Toma de contacto con cliente  
