@@ -1,6 +1,6 @@
 # Daily Scrum 
 
-**Fecha:** 03/03/2026 y 04/03/2026
+**Fecha:** 03/03/2026
  
 **Tipo:** Organización técnica + Base de datos + Infraestructura inicial  
 
