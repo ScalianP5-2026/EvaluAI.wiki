@@ -1,6 +1,12 @@
 ## Home - Miércoles 26 de febrero de 2026 
 ## Cuestiones a resolver en la 1ª reunión con Scalian (27/02/2026)
 
+**Fecha:** 26/02/2026
+  
+**Tipo:** Recopilación de Dudas y Requisitos
+
+---
+
 1. El cuestionario que alimenta el .csv ¿está definido o es necesario que lo diseñemos desde cero? 
 
     En caso afirmativo: ¿Google forms, plataforma en Scalian,....?
