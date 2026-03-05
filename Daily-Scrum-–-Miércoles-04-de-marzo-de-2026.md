@@ -1,6 +1,7 @@
 # Daily Scrum
 
 **Fecha:** 04/03/2026
+
 **Tipo:** Consolidación técnica + Revisión estratégica  
 
 ---
