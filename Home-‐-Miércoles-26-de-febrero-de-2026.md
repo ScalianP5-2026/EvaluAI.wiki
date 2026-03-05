@@ -1,4 +1,4 @@
-## Home - Miércoles 26 de febrero de 2026 
+## Home 
 ## Cuestiones a resolver en la 1ª reunión con Scalian (27/02/2026)
 
 **Fecha:** 26/02/2026
