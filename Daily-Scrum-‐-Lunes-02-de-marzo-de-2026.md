@@ -1,6 +1,6 @@
 # Daily Scrum 
 
-**Fecha:** Lunes 02 de marzo de 2026
+**Fecha:** 02/03/2026  
 **Tipo:** Seguimiento técnico – Definición final del instrumento y dataset  
 
 ---
