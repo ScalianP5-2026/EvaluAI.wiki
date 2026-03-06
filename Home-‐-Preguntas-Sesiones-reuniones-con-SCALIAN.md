@@ -1,4 +1,16 @@
 ## Home 
+
+## Cuestiones a resolver en la 2ª reunión con Scalian (06/02/2026)
+
+**Fecha:** 06/03/2026
+  
+**Tipo:** Planteamiento dudas sobre objetivos a perseguir
+
+
+
+
+***
+
 ## Cuestiones a resolver en la 1ª reunión con Scalian (27/02/2026)
 
 **Fecha:** 26/02/2026
@@ -58,3 +70,5 @@
     --Informes/Dashboard
 
     --Integracion herramientas terceras 
+
+
