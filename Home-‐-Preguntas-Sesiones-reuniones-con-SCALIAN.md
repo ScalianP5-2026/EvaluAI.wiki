@@ -6,8 +6,15 @@
   
 **Tipo:** Planteamiento dudas sobre objetivos a perseguir
 
+1. “¿Cómo miden actualmente si la formación tiene impacto (ya sea productividad, retención o cualquier otro indicador)?”
 
+2. “¿Tienen algún dato temporal? Por ejemplo, ¿miden el estado antes y después de la formación?”
 
+3. “Si pensáramos en predicción, ¿qué les ayudaría más? ¿Prever qué empleados podrían desmotivarse o qué tipo de formación tendrá mejor resultado?”
+
+4. “¿Ven valor en analizar el sentimiento de los empleados a través del chatbot o las encuestas?”
+
+5. "A futuro, ¿qué tipo de KPIs les gustaría ver en un dashboard final para tomar decisiones?”
 
 ***
 
