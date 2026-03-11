@@ -1,4 +1,8 @@
-# Fecha: 10/03/2026
+# Daily Scrum 
+
+**Fecha:** 10/03/2026
+  
+**Tipo:** Merge to dev and stabilization Dashboard Visual Audit  
 
 
 ## 🧩 Contexto
