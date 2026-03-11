@@ -1,4 +1,10 @@
-# 📅 Daily – Lunes
+# Daily Scrum 
+
+**Fecha:** 09/03/2026
+  
+**Tipo:** Executive Dashboard  
+
+---
 
 ## 🧩 Contexto
 Continuación del refinamiento del Executive Dashboard en la rama `feature/executive-dashboard`, con foco en calidad visual, narrativa ejecutiva e internacionalización completa (i18n).
